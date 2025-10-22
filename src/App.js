@@ -1,25 +1,51 @@
-import logo from './logo.svg';
-import './App.css';
+import logo from "./logo.svg";
+import "./App.css";
+import Shop from "./components/Shop";
+import ShopNow from "./components/ShopNow";
+import Brands from "./components/Brands";
+import NewArrivals from "./components/NewArrivals";
+import Selling from "./components/Selling";
+import Style from "./components/Style";
+import Customers from "./components/Customers";
+import LatestOferrs from "./components/LatestOferrs";
+import Footer from "./components/Footer";
+import Brand from "./components/Brand";
+import { BrowserRouter } from "react-router-dom";
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+
+<BrowserRouter>
+<div className="App">
+    <Shop />
+     <ShopNow />
+     <Brands />
+     <NewArrivals />
+     <Selling />
+     <Style />
+     <Customers />
+     <LatestOferrs />
+     <Footer />
+
+     
+</div>
+</BrowserRouter>
+
+
+//     <BrowserRouter> 
+//     <div className="App">
+//      <Shop />
+
+//       <Routes>
+//         <Route index element={ <> 
+//           <ShopNow />
+//         </>
+//       } />
+//         <Route path="/details" element={<Brand />} />
+//       </Routes>
+// </div>  
+// </BrowserRouter>  
   );
 }
-
 export default App;

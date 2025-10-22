@@ -1,0 +1,48 @@
+.taw{
+    padding: 10px;
+    text-align: right;
+}
+
+
+
+
+@media (max-width: 640px) { 
+.dacol {
+padding-bottom: 20px;
+}
+
+.yh{
+font-size: 4rem;
+}
+.row1{
+    width: 85%;
+    align-items: center;
+    justify-content: center;
+    margin-left: 40px;
+
+}
+  .tetr{
+    margin: 10px 0px 10px 0px;
+  }
+}
+
+
+@media (max-width: 1024px) { 
+.dacol {
+padding-bottom: 20px;
+}
+
+.yh{
+font-size: 4rem;
+}
+.row1{
+    width: 85%;
+    align-items: center;
+    justify-content: center;
+    margin-left: 40px;
+
+}
+  .tetr{
+    margin: 10px 0px 10px 0px;
+  }
+}

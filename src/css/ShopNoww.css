@@ -1,0 +1,84 @@
+.chg{
+    color: black;
+    font-size: 70px;
+      font-weight: bolder;
+}
+.ddl {
+    background-color: whitesmoke;
+}
+.butn{
+    background-color:black;
+    color: antiquewhite;
+    border-radius: 20px;
+    padding: 10px;
+    width: 30%;
+}
+
+.tt{
+    color:black; 
+}
+
+.tn{
+    color:rgb(109, 108, 108);
+}
+
+.dn{
+    align-items: left;
+}
+
+
+.custom-divider{
+  border-left: 1px solid #ccc;
+  border-right: 1px solid #ccc;
+}
+
+ /* // Extra small devices (portrait phones, less than 576px) */
+@media (max-width: 640px) { 
+
+    .dert {
+width: 100%;
+height: auto;
+  display: block;
+object-fit: cover;
+}
+
+.row2{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between; /* or center, flex-start, etc. */
+  gap: 20px;
+  padding: 2em;
+}
+
+.chg{
+    font-size: 5rem;
+}
+.butn{
+margin-left: 10em;
+}
+}
+
+@media (max-width: 1024x) { 
+
+    .dert {
+width: 100%;
+height: auto;
+  display: block;
+object-fit: cover;
+}
+
+.row2{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between; /* or center, flex-start, etc. */
+  gap: 20px;
+  padding: 2em;
+}
+
+.chg{
+    font-size: 5rem;
+}
+.butn{
+margin-left: 10em;
+}
+}

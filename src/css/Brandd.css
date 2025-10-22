@@ -1,0 +1,30 @@
+.rrw {
+  background-color: black;
+  color: whitesmoke;
+  padding: 10px;
+}
+
+
+ /* // Extra small devices (portrait phones, less than 576px) */
+@media (max-width: 640px) { 
+
+.rrw{
+display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+}
+
+@media (max-width:1024px) { 
+
+.rrw{
+display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+}
+
+
+

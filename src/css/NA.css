@@ -1,0 +1,68 @@
+.tet{
+  color: #000;
+  padding:20px;
+}
+.textArea{
+    color:black;
+    text-decoration: solid;
+    text-align: left;
+    
+}
+.ma{
+  color:#000;
+   text-decoration: solid;
+   font-size:20px;
+}
+
+.imgg{
+    background-color:rgb(230, 228, 228) ;
+  display: inline-block;
+  border-radius: 16px;
+}
+.stars {
+      color: #f5a623;
+      font-size: 25px;
+      text-align: left;
+    }
+
+.bote{
+  border-radius: 20px;
+  padding: 10px;
+  width: 15%;
+  margin: 20px 0px 20px 0px;
+
+}    
+
+
+ /* // Extra small devices (portrait phones, less than 576px) */
+@media (max-width: 640px) { 
+
+  .rwe{
+    width: 85%;
+  }
+
+  .adas{
+    align-items: center;
+    margin-left: 30px;
+  }
+  
+  .bote{
+    padding: 8px;
+  }
+}
+
+@media (max-width: 1024px) { 
+
+  .rwe{
+    width: 85%;
+  }
+
+  .adas{
+    align-items: center;
+    margin-left: 30px;
+  }
+  
+  .bote{
+    padding: 8px;
+  }
+}
