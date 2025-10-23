@@ -2,7 +2,7 @@ import React from "react";
 
 export default function Footer() {
   return (
-    <div className="container" style={{ backgroundColor: "whitesmoke" }}>
+    <div className="container-fluid" style={{ backgroundColor: "whitesmoke" }}>
       <div className="col-md-4">
         <div
           className="head1 text-left"
@@ -123,50 +123,54 @@ export default function Footer() {
               Careers
             </div>
           </div>
-           
-           <div style={{ marginTop: 20 }}>
-          <div
-            className="payment-logo"
-            style={{
-              display: "flex",
-              justifyContent: "center",
-              gap: 25,
-            }}
-           >
-            <img
-              src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg"
-              alt="Paypal"
-              style={{ height: 20 }}
-            />
-            <img
-              src="https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png"
-              alt="Visa"
-              style={{ height: 20 }}
-            />
-            <img
-              src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg"
-              alt="Mastercard"
-              style={{ height: 20 }}
-            />
-            <img
-              src="https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg"
-              alt="Bitcoin"
-              style={{ height: 20 }}
-            />
-            <img
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt_l-TdqXNOO8-SnFpcKIGg0OUQZjygNx7Ew&s"
-              alt="ApplePay"
-              style={{ height: 20 }}
-            />
-            <img
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt_l-TdqXNOO8-SnFpcKIGg0OUQZjygNx7Ew&s"
-              alt="GooglePay"
-              style={{ height: 20 }}
-            />
-          </div>
-        </div>
         </div>
       </div>
     </div>
   );
 }
+
+
+
+/*
+ <div style={{ marginTop: 20 }}>
+    <div
+      className="payment-logo"
+      style={{
+        display: "flex",
+        justifyContent: "center",
+        gap: 25,
+      }}
+    >
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg"
+        alt="Paypal"
+        style={{ height: 20 }}
+      />
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png"
+        alt="Visa"
+        style={{ height: 20 }}
+      />
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg"
+        alt="Mastercard"
+        style={{ height: 20 }}
+      />
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg"
+        alt="Bitcoin"
+        style={{ height: 20 }}
+      />
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt_l-TdqXNOO8-SnFpcKIGg0OUQZjygNx7Ew&s"
+        alt="ApplePay"
+        style={{ height: 20 }}
+      />
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt_l-TdqXNOO8-SnFpcKIGg0OUQZjygNx7Ew&s"
+        alt="GooglePay"
+        style={{ height: 20 }}
+      />
+    </div>
+  </div> 
+  */

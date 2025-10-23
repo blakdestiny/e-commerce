@@ -1,6 +1,6 @@
 import React from "react";
 import Shopp from "../css/Shopp.css";
-
+import{Link} from "react-router-dom";
 
 
 export default function Shop() {
@@ -36,7 +36,7 @@ export default function Shop() {
             <li><a href="#">One more separated link</a></li>
           </ul>
           </li> 
-        <li><a href="#">On Sale</a></li>
+        <li><Link to = "/onSale">On Sale</Link></li>
         <li><a href="#">New Arrivals</a></li>
         <li><a href="#">Brand</a></li>
       </ul>
@@ -55,3 +55,5 @@ export default function Shop() {
 </nav> 
   );
 }
+
+

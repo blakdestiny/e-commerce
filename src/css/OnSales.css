@@ -1,0 +1,32 @@
+.bottns{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;    /* adds consistent space between them and can increase or decrease the gap as needed  */
+    align-items: center;
+    margin: 1%;
+    padding-top: 1%;
+
+
+}
+
+
+.on-sale-name{
+    text-transform: "uppercase";
+    font-family: "'Belwe Bd BT', serif";
+    letter-spacing: 1px;
+    margin: 3%;
+
+}
+
+
+@media (max-width: 640px) { 
+    .col-md-4{
+        margin-bottom: 3%;
+    }
+}
+
+@media (max-width: 700px) { 
+    .col-md-4{
+        margin-bottom: 3%;
+    }
+}

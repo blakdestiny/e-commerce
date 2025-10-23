@@ -58,7 +58,7 @@ margin-left: 10em;
 }
 }
 
-@media (max-width: 1024x) { 
+@media (max-width: 1024px) { 
 
     .dert {
 width: 100%;
@@ -81,4 +81,32 @@ object-fit: cover;
 .butn{
 margin-left: 10em;
 }
+
+@media (max-width: 700px) { 
+
+    .dert {
+width: 100%;
+height: auto;
+  display: block;
+object-fit: cover;
+}
+
+.row2{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between; /* or center, flex-start, etc. */
+  gap: 20px;
+  padding: 2em;
+}
+
+.chg{
+    font-size: 5rem;
+}
+.butn{
+margin-left: 10em;
+align-items: center;
+}
+}
+
+
 }

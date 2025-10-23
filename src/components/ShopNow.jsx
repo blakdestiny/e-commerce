@@ -15,7 +15,7 @@ export default function ShopNow() {
             <div>Browse through our diverse meticulously crafted garments, designed <p>
                 to bring out your individuality and cater to your sense of style.</p></div>
            
-            <button type="button" className="butn btn stretch-btn">Shop Now</button>
+            <Link to ="/selling"><button type="button" className="butn btn stretch-btn">Shop Now</button></Link>
             
             <div className="row2">
                 <div className="col-md-4 qr2">

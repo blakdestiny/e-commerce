@@ -2,7 +2,7 @@ import React from 'react'
 
 export default function LatestOferrs() {
   return (
-    <div className="container" style={{backgroundColor:"black", borderRadius:"20px", marginTop:20}}>
+    <div className="container" style={{backgroundColor:"black", borderRadius:"20px", marginTop:20, marginBottom:20}}>
         <div className="col-md-8">
             <div className="text-left yh" style={{fontSize:"50px",fontFamily:"fantasy", padding:"30px", color:"white"}}>
                 STAY UP TO DATE ABOUT<br /> OUR  LATEST OFFERS
